@@ -1,16 +1,16 @@
-##🚀 Job Seeker Portal
+ # Job Seeker Portal
 
 A full-stack web application that connects job seekers and recruiters on one platform.
 
 ---
 
-##📌 Project Description
+## Project Description
 
 Job Seeker Portal helps candidates find job opportunities and allows recruiters to post vacancies and manage applications through a single platform.
 
-##✨ Features
+## Features
 
-##👨‍💻 Job Seeker
+### Job Seeker
 
 - User Registration and Login
 - Search Available Jobs
@@ -20,7 +20,7 @@ Job Seeker Portal helps candidates find job opportunities and allows recruiters 
 - Manage Profile
 - View Applied Jobs
 
-##🏢 Recruiter
+## Recruiter
 
 - Recruiter Registration and Login
 - Post Job Vacancies
@@ -28,7 +28,7 @@ Job Seeker Portal helps candidates find job opportunities and allows recruiters 
 - View Applicants
 - Update Application Status
 
-##🛠️ Technologies Used
+## Technologies Used
 
 Frontend| Backend| Database
 HTML| Node.js| MongoDB
@@ -37,7 +37,7 @@ JavaScript| |
 
 Other Tools: Multer, GitHub, Render
 
-##📂 Project Structure
+## Project Structure
 
 JobSeekerPortal/
 │
@@ -59,7 +59,7 @@ JobSeekerPortal/
 ├── package.json
 └── .gitignore
 
-##⚙️ How to Run
+## How to Run
 
 1. Clone the repository:
    "git clone https://github.com/himani8448/JobSeekerPortal.git"
@@ -76,16 +76,16 @@ JobSeekerPortal/
 5. Start the server:
    "npm start"
 
-##🌐 Live Website
+## Live Website
 
 "Job Seeker Portal" (https://jobseekerportal-ip4x.onrender.com)
 
-##🔗 Backend API
+## Backend API
 
 https://jobseekerportal-api.onrender.com
 
-##👩‍💻 Author
+## Author
 
-##Himani
+ **Himani**
 
 "GitHub Profile" (https://github.com/himani8448)
