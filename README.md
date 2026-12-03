@@ -1,54 +1,43 @@
-Job Seeker Portal
+🚀 Job Seeker Portal
 
-Project Description
+A full-stack web application that connects job seekers and recruiters on one platform.
 
-Job Seeker Portal is a full-stack web application designed to connect job seekers and recruiters on a single platform. It allows candidates to search and apply for jobs, while recruiters can post job vacancies and manage applications.
+---
 
-Features
+📌 Project Description
 
-For Job Seekers
+Job Seeker Portal helps candidates find job opportunities and allows recruiters to post vacancies and manage applications through a single platform.
+
+✨ Features
+
+👨‍💻 Job Seeker
 
 - User Registration and Login
-- Search and View Available Jobs
+- Search Available Jobs
 - View Job Details
 - Apply for Jobs
 - Upload Resume
 - Manage Profile
 - View Applied Jobs
 
-For Recruiters
+🏢 Recruiter
 
 - Recruiter Registration and Login
-- Post New Job Vacancies
+- Post Job Vacancies
 - Manage Posted Jobs
 - View Applicants
-- Manage Application Status
+- Update Application Status
 
-Technologies Used
+🛠️ Technologies Used
 
-Frontend:
+Frontend| Backend| Database
+HTML| Node.js| MongoDB
+CSS| Express.js| Mongoose
+JavaScript| | 
 
-- HTML
-- CSS
-- JavaScript
+Other Tools: Multer, GitHub, Render
 
-Backend:
-
-- Node.js
-- Express.js
-
-Database:
-
-- MongoDB
-- Mongoose
-
-Other Tools:
-
-- Multer (Resume Upload)
-- GitHub (Version Control)
-- Render (Deployment)
-
-Project Structure
+📂 Project Structure
 
 JobSeekerPortal/
 │
@@ -58,7 +47,6 @@ JobSeekerPortal/
 │   └── Job.js
 │
 ├── uploads/
-│
 ├── index.html
 ├── login.html
 ├── dashboard.html
@@ -69,43 +57,35 @@ JobSeekerPortal/
 ├── script.js
 ├── server.js
 ├── package.json
-├── package-lock.json
 └── .gitignore
 
-How to Run the Project
+⚙️ How to Run
 
 1. Clone the repository:
-
-git clone https://github.com/himani8448/JobSeekerPortal.git
+   "git clone https://github.com/himani8448/JobSeekerPortal.git"
 
 2. Open the project folder:
-
-cd JobSeekerPortal
+   "cd JobSeekerPortal"
 
 3. Install dependencies:
-
-npm install
+   "npm install"
 
 4. Create a ".env" file and add your MongoDB connection string:
-
-MONGO_URI=your_mongodb_connection_string
+   "MONGO_URI=your_mongodb_connection_string"
 
 5. Start the server:
+   "npm start"
 
-npm start
+🌐 Live Website
 
-6. Open the frontend website in your browser or use the deployed website.
+"Job Seeker Portal" (https://jobseekerportal-ip4x.onrender.com)
 
-Live Website
-
-https://jobseekerportal-ip4x.onrender.com
-
-Backend API
+🔗 Backend API
 
 https://jobseekerportal-api.onrender.com
 
-Author
+👩‍💻 Author
 
 Himani
 
-GitHub: https://github.com/himani8448
+"GitHub Profile" (https://github.com/himani8448)
